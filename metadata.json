@@ -1,0 +1,6 @@
+{
+  "name": "MérlegPro",
+  "description": "Hungarian Accounting & International Transport AI Payroll Automation Platform with 2026 tax engine, Bérprogram 2026 bridge, MNB exchange rates, and Gemini invoice OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
